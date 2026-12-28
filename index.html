@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DebbieDeco Registration Portal</title>
+<meta name="description" content="Free registration for the Youth Balloon and Event Setup Training Program, ages 7 to 25. February 13th and February 20th, 2027, Windsor, ON.">
+<meta property="og:title" content="DebbieDeco Registration Portal">
+<meta property="og:description" content="Youth Balloon and Event Setup Training Program. Free registration, ages 7 to 25. February 13th and February 20th, 2027.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap">
+<style>
+:root{--gold:#e19507;--red:#c4220c;--ink:#1c1917;--soft:#57534e;--line:#a8a29e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);background:#fff;font:16px/1.55 Montserrat,"Segoe UI",Arial,sans-serif}
+h1,h2,.mark{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.12;margin:0}
+.page{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:100vh}
+aside{background:#000;color:#fff;position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column}
+.intro{padding:40px 44px 0;position:relative;z-index:1}
+.mark{font-size:32px}.mark b{color:var(--gold)}
+.with{display:flex;align-items:center;gap:12px;margin:6px 0 34px;font-size:14px;color:#d6d3d1}
+.with img{width:138px;height:auto;display:block}
+h1{font-size:clamp(32px,3.3vw,46px);text-wrap:balance}
+.free{display:inline-block;background:var(--gold);color:#000;font-weight:700;border-radius:99px;padding:8px 20px;margin:24px 0 20px}
+.facts{margin:0;font-size:15px;color:#e7e5e4}.facts p{margin:0 0 6px}
+#garland{display:block;width:100%;flex:1 1 0;min-height:0;margin-top:14px}
+main{padding:44px clamp(20px,5vw,72px) 32px;display:flex;flex-direction:column}
+.wrap{width:100%;max-width:660px;margin:0 auto}
+h2{font-size:32px}
+.lead{margin:8px 0 28px;color:var(--soft)}
+fieldset{border:0;padding:0;margin:0 0 30px}
+legend{font-weight:700;font-size:19px;padding:0;margin-bottom:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.f{margin-bottom:18px}
+label,.q{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+input[type=text],input[type=email],input[type=tel],select{width:100%;height:50px;font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:0 14px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.bad{border-color:var(--red)!important}
+.err{display:block;color:var(--red);font-size:14px;font-weight:500;margin-top:5px}.err:empty{display:none}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{display:flex;align-items:center;gap:9px;margin:0;font-weight:500;border:1.5px solid var(--line);border-radius:10px;padding:0 18px;height:50px;cursor:pointer}
+.opts label:has(:checked){border-color:#000;background:#000;color:#fff}
+input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:var(--gold);flex:none;margin:0}
+.agree{display:flex;gap:12px;align-items:flex-start;font-weight:500;margin:0;cursor:pointer}.agree input{margin-top:2px}
+.privacy{font-size:14px;color:var(--soft);margin:14px 0 24px}
+button{font:inherit;font-weight:700;border:0;border-radius:10px;height:56px;padding:0 34px;background:var(--gold);color:#000;cursor:pointer;width:100%}
+button:hover{background:#f0a51a}button:disabled{background:#d6d3d1;cursor:wait}
+button.plain{background:#000;color:#fff;width:auto}
+.note{border-radius:10px;padding:14px 18px;margin:0 0 20px;font-weight:500}
+.fail{background:#fdecea;color:#8f1807}.preview{background:#fff3d6}
+.hp{position:absolute;left:-9999px}
+[hidden]{display:none!important}
+#done{padding:40px 0;outline:0}.ref{font-size:30px;font-weight:700;margin:6px 0 22px;letter-spacing:.02em}
+footer{margin-top:auto;padding-top:30px;font-size:14px;color:var(--soft)}footer p{margin:0 0 4px}footer b{color:var(--ink)}
+@media(max-width:860px){
+ .page{display:block}aside{position:static;height:auto}.intro{padding:26px 20px 0}.with{margin-bottom:22px}
+ #garland{height:150px;flex:none}main{padding-top:30px}
+}
+@media(max-width:480px){.row{grid-template-columns:1fr;gap:0}.opts label{flex:1 1 auto;padding:0 14px}}
+</style>
+</head>
+<body>
+<div class="page">
+<aside>
+ <div class="intro">
+  <p class="mark">Debbie<b>Deco</b></p>
+  <div class="with"><span>in collaboration with</span><img alt="Black Kids In Action" src="data:image/png;base64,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"></div>
+  <h1>Youth Balloon and Event Setup Training Program</h1>
+  <p class="free">Free registration, ages 7 to 25</p>
+  <div class="facts">
+   <p>Two weeks training program</p>
+<p><b>Training dates: February 13th and February 20th, 2027</b></p>
+   <p>Trainer: Deborah Aribilola, DebbieDeco</p>
+   <p>1050 University Ave West, Windsor, ON</p>
+  </div>
+ </div>
+ <svg id="garland" viewBox="0 0 520 300" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+</aside>
+<main>
+ <div class="wrap">
+  <div id="closed" hidden><h2>Registration is closed</h2><p class="lead">Please call +1 (226) 350-0797 to ask about places.</p></div>
+  <form id="form" novalidate>
+   <h2>DebbieDeco Registration Portal</h2>
+   <p class="lead">Fill in one form for each participant. If the participant is under 18, a parent or guardian must complete it.</p>
+   <fieldset>
+    <legend>Participant</legend>
+    <div class="row">
+     <div class="f"><label for="firstName">First name</label><input type="text" id="firstName" maxlength="60" autocomplete="off"><span class="err"></span></div>
+     <div class="f"><label for="lastName">Last name</label><input type="text" id="lastName" maxlength="60" autocomplete="off"><span class="err"></span></div>
+     <div class="f"><label for="age">Age</label><select id="age"><option value="">Choose age</option></select><span class="err"></span></div>
+     <div class="f"><label for="city">City or town</label><input type="text" id="city" maxlength="60" autocomplete="address-level2"><span class="err"></span></div>
+    </div>
+    <div class="f"><span class="q" id="latexQ">Does the participant have a latex allergy?</span>
+     <div class="opts" role="radiogroup" aria-labelledby="latexQ" id="latex">
+      <label><input type="radio" name="latex" value="No" id="latexNo">No</label>
+      <label><input type="radio" name="latex" value="Yes" id="latexYes">Yes</label>
+      <label><input type="radio" name="latex" value="Not sure" id="latexUnsure">Not sure</label>
+     </div><span class="err"></span></div>
+   </fieldset>
+   <fieldset id="adult" hidden>
+    <legend>Contact details</legend>
+    <div class="row">
+     <div class="f"><label for="email">Email</label><input type="email" id="email" maxlength="120" autocomplete="email"><span class="err"></span></div>
+     <div class="f"><label for="phone">Phone</label><input type="tel" id="phone" maxlength="30" autocomplete="tel"><span class="err"></span></div>
+    </div>
+   </fieldset>
+   <fieldset id="minor" hidden>
+    <legend>Parent or guardian</legend>
+    <div class="f"><label for="guardianName">Full name</label><input type="text" id="guardianName" maxlength="120" autocomplete="name"><span class="err"></span></div>
+    <div class="row">
+     <div class="f"><label for="guardianEmail">Email</label><input type="email" id="guardianEmail" maxlength="120" autocomplete="email"><span class="err"></span></div>
+     <div class="f"><label for="guardianPhone">Phone</label><input type="tel" id="guardianPhone" maxlength="30" autocomplete="tel"><span class="err"></span></div>
+    </div>
+   </fieldset>
+   <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
+   <div id="consentBox" hidden>
+    <label class="agree"><input type="checkbox" id="consent"><span id="consentText"></span></label><span class="err"></span>
+    <p class="privacy">We ask only for what we need to run the program. To see, correct or remove your details, call +1 (226) 350-0797.</p>
+   </div>
+   <div id="fail" class="note fail" role="alert" hidden></div>
+   <button id="send">Register</button>
+  </form>
+  <div id="done" tabindex="-1" hidden>
+   <h2 id="doneTitle"></h2>
+   <p class="lead" id="doneText"></p>
+   <div id="refBox"><div>Your reference number</div><div class="ref" id="ref"></div></div>
+   <button class="plain" id="again" type="button">Register another person</button>
+  </div>
+ </div>
+ <footer class="wrap"><p>A DebbieDeco program in collaboration with Black Kids In Action</p><p>bkia.ca &nbsp;|&nbsp; +1 (226) 350-0797</p><p>Funded by: <b>CANADA SERVICE CORPS</b></p></footer>
+</main>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id), API='https://script.google.com/macros/s/AKfycbxYpL6n6C-9N4LFHmJ-_ieckI1Jol0plqLdHY1YxzT5U9UnJPXO10Cs6LGeuaZvg0xx/exec';
+// credentials:'omit' keeps visitors' own Google sign-ins out of it
+const call=(url,opt)=>fetch(url,{credentials:'omit',...opt}).then(r=>{if(!r.ok)throw new Error();return r.json();});
+for(let a=7;a<=25;a++) $('age').add(new Option(a,a));
+
+// balloon garland, drawn in the program colours
+const C=['#e19507','#f6c65b','#d9270f','#f5f1ea','#b9780a','#f5f1ea','#509748','#e19507'];
+let seed=11; const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+let s='<defs>'+[...new Set(C)].map(c=>`<radialGradient id="g${c.slice(1)}" cx=".34" cy=".28" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".22" stop-color="${c}"/><stop offset="1" stop-color="${c}"/></radialGradient><radialGradient id="s${c.slice(1)}" cx=".4" cy=".35" r=".7"><stop offset=".6" stop-opacity="0"/><stop offset="1" stop-opacity=".45"/></radialGradient>`).join('')+'</defs>';
+const B=[];
+for(let i=0;i<=46;i++){const t=i/46,x=-30+580*t,y=70+150*Math.sin(Math.PI*t);
+ for(let k=0;k<3;k++) B.push([x+(rnd()-.5)*46,y+(rnd()-.5)*92,k?11+rnd()*13:24+rnd()*16,C[Math.floor(rnd()*C.length)]]);}
+B.sort((a,b)=>b[2]-a[2]).forEach(([x,y,r,c])=>{const p=`cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="${r.toFixed(1)}" ry="${(r*1.08).toFixed(1)}"`;s+=`<ellipse ${p} fill="url(#g${c.slice(1)})"/><ellipse ${p} fill="url(#s${c.slice(1)})"/>`;});
+$('garland').innerHTML=s;
+
+const age=()=>Number($('age').value), minor=()=>age()&&age()<18;
+function sections(){const a=age();$('adult').hidden=!(a>=18);$('minor').hidden=!minor();$('consentBox').hidden=!a;
+ $('consentText').textContent=minor()?'I am this participant\u2019s parent or legal guardian. I agree to them taking part, and to these details being used to run the program.':'I agree to take part, and to these details being used to run the program.';}
+$('age').addEventListener('change',()=>{$('consent').checked=false;sections();});
+
+const mail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), tel=v=>{const n=v.replace(/\D/g,'').length;return n>=10&&n<=15;};
+function mark(el,msg){const f=el.closest('.f')||$('consentBox'),e=f.querySelector('.err');e.textContent=msg||'';el.classList.toggle('bad',!!msg);
+ e.id=el.id+'Err';const t=el.id==='latex'?$('latexNo'):el;msg?t.setAttribute('aria-invalid','true'):t.removeAttribute('aria-invalid');t.setAttribute('aria-describedby',e.id);return msg?t:null;}
+const latex=()=>(document.querySelector('[name=latex]:checked')||{}).value||'';
+function check(){const v=id=>$(id).value.trim(),bad=[],t=(id,ok,m)=>{const b=mark($(id),ok?'':m);if(b)bad.push(b);};
+ t('firstName',v('firstName'),'Enter a first name');t('lastName',v('lastName'),'Enter a last name');t('age',age(),'Choose an age from 7 to 25');t('city',v('city'),'Enter a city or town');
+ t('latex',latex(),'Choose an answer');
+ if(age()>=18){t('email',mail(v('email')),'Enter an email, like name@example.com');t('phone',tel(v('phone')),'Enter a phone number with area code');}
+ if(minor()){t('guardianName',v('guardianName'),'Enter the parent or guardian\u2019s name');t('guardianEmail',mail(v('guardianEmail')),'Enter an email, like name@example.com');t('guardianPhone',tel(v('guardianPhone')),'Enter a phone number with area code');}
+ if(age())t('consent',$('consent').checked,'Tick this box to register');
+ return bad;}
+function fail(m){$('fail').textContent=m;$('fail').hidden=!m;}
+function busy(b){$('send').disabled=b;$('send').textContent=b?'Sending\u2026':'Register';}
+function finish(name,ref){$('form').hidden=true;$('done').hidden=false;
+ $('doneTitle').textContent=ref?name+' is registered':'The form works';
+ $('doneText').textContent=ref?'Thank you. Please write down or take a picture of the reference number below.':'This is a preview, so nothing was saved.';
+ $('refBox').hidden=!ref;$('ref').textContent=ref||'';$('done').focus({preventScroll:true});$('done').scrollIntoView();}
+$('form').addEventListener('submit',ev=>{ev.preventDefault();if($('send').disabled)return;fail('');
+ const bad=check();if(bad.length){bad[0].focus();return;}
+ const d={latex:latex(),consent:$('consent').checked};['firstName','lastName','age','city','email','phone','guardianName','guardianEmail','guardianPhone','website'].forEach(i=>d[i]=$(i).value);
+ const name=d.firstName.trim();
+ busy(true);
+const known=/^(Please|This program|This person|Registration is|Sorry)/,call_us=' or call +1 (226) 350-0797.';
+call(API,{method:'POST',body:JSON.stringify(d)}).then(r=>{busy(false);
+if(r&&r.ok)return finish(name,r.reference);
+const m=String(r&&r.message||'').replace(/^Error:\s*/,'');fail(known.test(m)?m:'We could not confirm your registration. Please try again,'+call_us);})
+.catch(()=>{busy(false);fail('We could not confirm your registration. Please check your internet connection and try again,'+call_us);});
+});
+$('form').addEventListener('input',e=>{const el=e.target.name==='latex'?$('latex'):e.target;if(el.classList.contains('bad'))mark(el,'');});
+$('again').addEventListener('click',()=>{$('form').reset();sections();fail('');$('done').hidden=true;$('form').hidden=false;$('form').scrollIntoView();$('firstName').focus({preventScroll:true});});
+sections();
+call(API+'?status=1').then(r=>{if(r&&r.open===false){$('form').hidden=true;$('closed').hidden=false;}}).catch(()=>{});
+}
+</script>
+</body>
+</html>
